@@ -1,9 +1,12 @@
 # EnderElevator
 
-![Version](https://img.shields.io/badge/Version-1.1.4-blue) ![Hytale](https://img.shields.io/badge/Game-Hytale-orange)
-![Tested On](https://img.shields.io/badge/Tested%20On-HytaleServer%20v2026.04.30--b4f6a911e-green)
+![Version](https://img.shields.io/badge/Version-1.1.7-blue) ![Hytale](https://img.shields.io/badge/Hytale-0.9.0--pre.1-orange)
 
 **EnderElevator** is a Hytale mod that introduces a dynamic elevator system, allowing for practical and fluid vertical transportation between floors.
+
+Version 1.1.7 targets Hytale Update 9 pre-release (`0.9.0-pre.1`). The plugin and
+asset pack loaded in a fresh test world. Player tests for upward travel,
+downward travel, and blocked destinations are pending.
 
 ## 🚀 Features
 

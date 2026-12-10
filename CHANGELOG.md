@@ -3,6 +3,13 @@ All notable changes to this project will be documented in this file.
 The format is based on [Keep a Changelog](https://keepachangelog.com/en/1.0.0/),
 and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0.html).
 
+[1.1.7] - 2026-12-10
+
+### Compatibility Update
+
+* Build with JDK 27 and Gradle 9.9.4 against Hytale Update 9 pre-release (`0.9.0-pre.1`). The mod still emits Java 25 bytecode.
+* Verified plugin and asset pack loading in a fresh test world. Player tests for upward travel, downward travel, and blocked destinations are pending.
+
 [1.1.6] - 2026-10-14
 
 ### Compatibility Update
