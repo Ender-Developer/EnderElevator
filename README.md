@@ -1,9 +1,12 @@
 # EnderElevator
 
-![Version](https://img.shields.io/badge/Version-1.1.4-blue) ![Hytale](https://img.shields.io/badge/Game-Hytale-orange)
-![Tested On](https://img.shields.io/badge/Tested%20On-HytaleServer%20v2026.04.30--b4f6a911e-green)
+![Version](https://img.shields.io/badge/Version-1.1.7-blue) ![Hytale](https://img.shields.io/badge/Hytale-0.9.0--pre.1-orange)
 
 **EnderElevator** is a Hytale mod that introduces a dynamic elevator system, allowing for practical and fluid vertical transportation between floors.
+
+Version 1.1.7 targets Hytale Update 9 pre-release (`0.9.0-pre.1`). The plugin and
+asset pack loaded in a fresh test world. Player tests for upward travel,
+downward travel, and blocked destinations are pending.
 
 ## 🚀 Features
 
@@ -62,6 +65,15 @@ To create a specific color, combine **1x Ender Elevator** with the corresponding
 2.  Place the mod files into your Hytale server's `mods` folder
 
 ## 🧰 Development
+
+For Hytale Update 9 pre-release, use JDK 27 and select the pre-release channel in
+the launcher. Run `./gradlew printHytaleInstall` to verify the selected server
+JAR before running `./gradlew clean build`. The launcher's `patchline.json`
+takes precedence over `-Ppatchline`. The mod still emits Java 25 bytecode.
+
+Upward searches stop at Y=318 and downward searches stop at Y=1, subject to
+`MaxSearchDistance`. Place both floors between those elevations with two blocks
+of air above each landing. The limits stay fixed in cubic worlds.
 
 To refresh browsable Hytale server sources from the installed game, run:
 
