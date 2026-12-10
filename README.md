@@ -63,6 +63,15 @@ To create a specific color, combine **1x Ender Elevator** with the corresponding
 
 ## 🧰 Development
 
+For Hytale Update 9 pre-release, use JDK 27 and select the pre-release channel in
+the launcher. Run `./gradlew printHytaleInstall` to verify the selected server
+JAR before running `./gradlew clean build`. The launcher's `patchline.json`
+takes precedence over `-Ppatchline`. The mod still emits Java 25 bytecode.
+
+Upward searches stop at Y=318 and downward searches stop at Y=1, subject to
+`MaxSearchDistance`. Place both floors between those elevations with two blocks
+of air above each landing. The limits stay fixed in cubic worlds.
+
 To refresh browsable Hytale server sources from the installed game, run:
 
 ```powershell
